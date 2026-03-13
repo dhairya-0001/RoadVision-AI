@@ -1,0 +1,17 @@
+project_name: "RoadVision AI"
+dataset:
+  input_size: 128
+  batch_size: 16
+  classes:
+    - Dry
+    - Wet
+    - Snowy
+    - Damaged
+training:
+  epochs: 10
+  learning_rate: 0.001
+model:
+  path: "models/road_classifier.pth"
+inference:
+  confidence_threshold: 0.6
+  process_every_n_frames: 2
