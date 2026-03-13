@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # RoadVision AI
 
 RoadVision AI is a lightweight Road Surface Condition Classification system built specifically for CPU-execution on low-end hardware. It aims to accurately classify real-world road states (Dry, Wet, Snowy, or Damaged) in real-time from camera or video feeds, aiding in safe driving behavior.
@@ -54,3 +55,7 @@ Our simple dataset curation pipeline focuses on minimal, effective augmentations
    uvicorn backend.main:app --reload
    ```
 4. Access via **`http://localhost:8000`**. Use the UI's mode selection to try Webcam, Image, or Video classifications! 
+=======
+# RoadVision-AI
+Developed a CPU-optimized road surface classification system using MobileNetV2 transfer learning to detect dry, wet, snowy, and damaged roads in real time, deployed through an interactive FastAPI web dashboard for autonomous driving safety analysis.
+>>>>>>> 42d25bd8b179bd3ba573dbf396cc58bb1048dac7
