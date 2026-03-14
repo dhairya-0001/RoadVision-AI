@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 app:
   name: "NeuroDrive AI"
   version: "1.0.0"
@@ -16,3 +17,22 @@ model:
 inference:
   frame_skip: 2 # process every 2nd frame
   smoothing_factor: 0.2
+=======
+project_name: "RoadVision AI"
+dataset:
+  input_size: 128
+  batch_size: 16
+  classes:
+    - Dry
+    - Wet
+    - Snowy
+    - Damaged
+training:
+  epochs: 10
+  learning_rate: 0.001
+model:
+  path: "models/road_classifier.pth"
+inference:
+  confidence_threshold: 0.6
+  process_every_n_frames: 2
+>>>>>>> 104e8a0c8902f0b73df18c54f76e955d6af94391

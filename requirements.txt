@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 fastapi
 uvicorn
 torch
@@ -6,4 +7,13 @@ opencv-python-headless
 numpy
 python-multipart
 jinja2
+=======
+torch
+torchvision
+fastapi
+uvicorn
+python-multipart
+opencv-python
+pillow
+>>>>>>> 104e8a0c8902f0b73df18c54f76e955d6af94391
 pyyaml
