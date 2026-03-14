@@ -1,0 +1,18 @@
+app:
+  name: "NeuroDrive AI"
+  version: "1.0.0"
+  description: "Lightweight end-to-end autonomous driving simulation system"
+
+paths:
+  model_path: "models/steering_model.pth"
+  uploads_dir: "uploads/"
+  outputs_dir: "outputs/"
+  dataset_dir: "data/"
+
+model:
+  input_shape: [3, 66, 200]
+  use_cpu: true
+
+inference:
+  frame_skip: 2 # process every 2nd frame
+  smoothing_factor: 0.2

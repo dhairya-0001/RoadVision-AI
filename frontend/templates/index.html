@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroDrive AI - Autonomous Simulator</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="hud-container">
+        <header class="hud-header">
+            <div class="header-logo">
+                <h1>NeuroDrive AI</h1>
+                <span>// CPU END-TO-END AUTONOMOUS SIMULATION PLATFORM</span>
+            </div>
+            <div class="header-status">LIVE</div>
+        </header>
+
+        <div class="hud-main">
+            <!-- Left panel: Controls & Video Upload -->
+            <div class="panel controls-panel">
+                <h2>SYSTEM INITIALIZATION</h2>
+                <div class="upload-section">
+                    <label for="video-upload" class="upload-btn">
+                        <span>SELECT VIDEO SOURCE</span>
+                    </label>
+                    <input type="file" id="video-upload" accept="video/mp4,video/mkv,video/avi" />
+                </div>
+                <div class="upload-section">
+                    <label for="image-upload" class="upload-btn alt-btn">
+                        <span>SELECT IMAGE SOURCE</span>
+                    </label>
+                    <input type="file" id="image-upload" accept="image/*" />
+                </div>
+                
+                <div class="system-logs">
+                    <h3>SYSTEM LOGS</h3>
+                    <div id="log-output">
+                        >[SYSTEM] Awaiting video sequence...
+                    </div>
+                </div>
+
+                <div class="status-indicator">
+                    <div class="indicator-light" id="status-light"></div>
+                    <span id="status-text">SYSTEM STANDBY</span>
+                </div>
+            </div>
+
+            <!-- Center panel: Video Output -->
+            <div class="panel video-panel">
+                <div class="video-container">
+                    <img id="video-feed" src="" alt="NO FEED / STANDBY" />
+                    <!-- Loading Indicator Overlay -->
+                    <div class="loading-overlay" id="loading-overlay" style="display: none;">
+                        <div class="spinner"></div>
+                        <span>CONNECTING FEED</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right panel: Telemetry & Steering -->
+            <div class="panel telemetry-panel">
+                <h2>TELEMETRY DATA</h2>
+                
+                <div class="data-group">
+                    <span class="label">PREDICTED STEERING ANGLE</span>
+                    <span class="value" id="telemetry-angle">0.000</span>
+                </div>
+                
+                <div class="data-group">
+                    <span class="label">CURRENT DIRECTION</span>
+                    <span class="value" id="telemetry-direction">STRAIGHT</span>
+                </div>
+                
+                <div class="data-group">
+                    <span class="label">SIMULATOR FPS</span>
+                    <span class="value" id="telemetry-fps">0</span>
+                </div>
+
+                <div class="steering-wheel-container">
+                    <img src="/static/steering_wheel.svg" alt="Steering Wheel Visualizer" id="steering-wheel" />
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="/static/script.js"></script>
+    <script src="/static/animations.js"></script>
+</body>
+</html>
